@@ -13,7 +13,6 @@ Este repo documenta las pruebas que vengo haciendo en un entorno virtualizado pr
 | Wazuh-Server  | SIEM (indexer + manager + dashboard)       | Ubuntu Server 24.04 LTS, instalación all-in-one |
 | Kali Linux    | Atacante                                   | Herramientas de pentesting (Hydra, etc.) |
 | Ubuntu-SRV    | Víctima (endpoint Linux con agente Wazuh)  | Ubuntu Server 24.04 LTS                |
-| Windows 10    | Víctima (endpoint Windows con agente Wazuh)| Edición Home                           |
 
 Todo corre en VirtualBox, en modo **Bridged**, sobre una red doméstica.
 
